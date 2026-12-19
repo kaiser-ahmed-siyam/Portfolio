@@ -1,0 +1,20 @@
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+import type { Project } from "@/data/portfolio";
+import { ProjectArtwork } from "@/components/ProjectArtwork";
+
+export function ProjectCard({ project }: { project: Project }) {
+  return (
+    <article className="project-card">
+      <Link href={`/projects/${project.slug}`} className="project-card-link">
+        <ProjectArtwork index={project.index} />
+        <div className="project-card-content">
+          <div className="project-meta"><span>{project.year}</span><span>{project.category}</span></div>
+          <h3>{project.title}{project.accentTitle && <><br /><em>{project.accentTitle}</em></>} <ArrowUpRight size={22} strokeWidth={1.4} /></h3>
+          <p>{project.description}</p>
+          <span className="text-link">View project <span aria-hidden="true">→</span></span>
+        </div>
+      </Link>
+    </article>
+  );
+}
