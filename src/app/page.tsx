@@ -25,7 +25,7 @@ export default function HomePage() {
 
         <section id="about" className="about section-shell section-rule">
           <div className="about-copy"><SectionLabel>About me</SectionLabel><h2>A statistician&apos;s perspective on <em>intelligent</em> systems.</h2><p>I combine statistical thinking with modern machine learning to investigate real-world problems. My work spans computer vision, time-series forecasting, natural language processing, and AI research.</p><a className="text-link" href="#contact">Let&apos;s connect <span aria-hidden="true">→</span></a></div>
-          <div className="stat-grid"><div className="stat-card"><strong>03</strong><span>Featured projects</span></div><div className="stat-card"><strong>01</strong><span>Research thesis</span></div><div className="stat-card"><strong>04</strong><span>Areas of practice</span></div><div className="stat-card"><strong>∞</strong><span>Curiosity</span></div></div>
+          <div className="stat-grid"><div className="stat-card"><strong>3+</strong><span>Years of learning</span></div><div className="stat-card"><strong>03</strong><span>Featured projects</span></div><div className="stat-card"><strong>01</strong><span>Research thesis</span></div><div className="stat-card"><strong>∞</strong><span>Curiosity</span></div></div>
         </section>
 
         <section id="work" className="work section-band section-shell"><div className="section-heading"><div><SectionLabel>Featured projects</SectionLabel><h2>Selected work</h2></div><Link className="text-link" href="/projects">View all projects <span aria-hidden="true">→</span></Link></div><div className="project-grid">{projects.map((project) => <ProjectCard key={project.slug} project={project} />)}</div></section>
