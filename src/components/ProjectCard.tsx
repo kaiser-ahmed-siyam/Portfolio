@@ -5,7 +5,7 @@ import { ProjectArtwork } from "@/components/ProjectArtwork";
 
 export function ProjectCard({ project }: { project: Project }) {
   return (
-    <article className="project-card">
+    <article className="project-card reveal-on-scroll">
       <Link href={`/projects/${project.slug}`} className="project-card-link">
         <ProjectArtwork index={project.index} />
         <div className="project-card-content">
