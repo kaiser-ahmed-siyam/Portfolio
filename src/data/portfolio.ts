@@ -1,5 +1,14 @@
 export type ProjectStatus = "in-progress" | "research" | "experimental";
 
+export const profile = {
+  name: "Kaiser Ahmed",
+  email: "kaiserahmed2001@gmail.com",
+  location: "Bangladesh · UTC+6",
+  availability: "Open to thoughtful collaborations",
+  github: "https://github.com/kaiser-ahmed-siyam",
+  linkedin: "https://www.linkedin.com/in/kaiser-ahmed-siyam",
+};
+
 export interface Project {
   slug: string;
   index: string;

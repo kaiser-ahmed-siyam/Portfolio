@@ -9,8 +9,7 @@ const links = [
   ["About", "/#about"],
   ["Work", "/#work"],
   ["Research", "/#research"],
-  ["Skills", "/#skills"],
-  ["Education", "/#education"],
+  ["Writing", "/writing"],
   ["Contact", "/#contact"],
 ];
 
